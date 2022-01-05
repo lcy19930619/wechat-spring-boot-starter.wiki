@@ -32,4 +32,5 @@ public class SubscribeEventMessageListener extends AbstractWeiXinEventListener {
     public WeiXinMessageResponse handler(AbstractWeiXinMessage abstractWeiXinMessage) {
         return WeiXinMessageResponse.buildText(supportEventType().getDescription() + " done");
     }
+}
 ```
