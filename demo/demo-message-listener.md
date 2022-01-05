@@ -1,4 +1,4 @@
-```
+```java
 import net.jlxxw.wechat.component.listener.AbstractWeiXinMessageListener;
 import net.jlxxw.wechat.dto.message.AbstractWeiXinMessage;
 import net.jlxxw.wechat.enums.WeiXinMessageTypeEnum;
