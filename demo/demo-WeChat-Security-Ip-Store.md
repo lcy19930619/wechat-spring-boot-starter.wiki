@@ -5,11 +5,13 @@ import net.jlxxw.wechat.security.WeChatSecurityIpStore;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import org.springframework.stereotype.Component;
 
 /**
  * @author chunyang.leng
  * @date 2021-12-21 2:32 下午
  */
+@Component
 public class MyStore implements WeChatSecurityIpStore {
         
     // todo 可以更换为redis / MySQL等非内存数据库，用于解决集群共享问题
